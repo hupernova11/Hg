@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TCG Friendly Match</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <h1>친선매치 대기실</h1>
+    <div id="lobby">
+      <p>플레이어가 2명 들어와야 게임을 시작할 수 있습니다.</p>
+      <button id="joinBtn">플레이어 참가</button>
+      <div id="players"></div>
+      <button id="startMatchBtn" disabled>매치 시작</button>
+    </div>
+    <div id="deckSelect" class="hidden">
+      <h2>덱 선택</h2>
+      <button class="deckBtn">덱 A</button>
+      <button class="deckBtn">덱 B</button>
+      <button class="deckBtn">덱 C</button>
+    </div>
+    <div id="game" class="hidden">
+      <h2>게임 화면</h2>
+      <p id="status">매치가 시작되었습니다!</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
